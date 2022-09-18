@@ -6,7 +6,6 @@ store = {
       [spotId]: {
         spotData,
       },
-      optionalOrderedList: [],
     },
     singleSpot: {
       spotData,
