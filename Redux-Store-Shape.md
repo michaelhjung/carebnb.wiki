@@ -23,13 +23,11 @@ store = {
           spotData,
         },
       },
-      optionalOrderedList: [],
     },
     spot: {
       [bookingId]: {
         bookingData,
       },
-      optionalOrderedList: [],
     },
   },
 };
