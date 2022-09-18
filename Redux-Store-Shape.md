@@ -4,16 +4,16 @@ store = {
   spots: {
     allSpots: {
       [spotId]: {
-        spotData,
-      },
+        spotData
+      }
     },
     singleSpot: {
       spotData,
       SpotImages: [imagesData],
       Owner: {
-        ownerData,
-      },
-    },
+        ownerData
+      }
+    }
   },
   bookings: {
     user: {
@@ -21,14 +21,14 @@ store = {
         bookingData,
         Spot: {
           spotData,
-        },
-      },
+        }
+      }
     },
     spot: {
       [bookingId]: {
-        bookingData,
-      },
-    },
-  },
+        bookingData
+      }
+    }
+  }
 };
 ```
