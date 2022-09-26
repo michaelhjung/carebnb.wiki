@@ -15,5 +15,5 @@
 * A booking can be created by a session user if the user is not the owner of the spot.
 * Bookings of the current user can be read if the user is logged in.
 * All bookings of a specific spot can be read.
-* A booking can be deleted if the session user created the booking OR is the owner of the spot.
+* A booking can be deleted if the session user created the booking.
 
