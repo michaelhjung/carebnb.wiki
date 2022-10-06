@@ -30,7 +30,7 @@ store = {
       }
     }
   },
-reviews: {
+  reviews: {
     spot: {
       [reviewId]: {
         reviewData,
