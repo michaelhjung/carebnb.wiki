@@ -30,5 +30,31 @@ store = {
       }
     }
   }
-};
+}
+  reviews: {
+    spot: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        ReviewImages: [imagesData],
+      },
+      optionalOrderedList: [],
+    },
+    user: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
+        },
+        Spot: {
+          spotData,
+        },
+        ReviewImages: [imagesData],
+      },
+      optionalOrderedList: [],
+    },
+  },
+;
 ```
