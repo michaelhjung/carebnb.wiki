@@ -29,8 +29,7 @@ store = {
         bookingData
       }
     }
-  }
-},
+  },
 reviews: {
     spot: {
       [reviewId]: {
@@ -56,5 +55,5 @@ reviews: {
       optionalOrderedList: [],
     },
   },
-;
+};
 ```
