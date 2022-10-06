@@ -39,7 +39,6 @@ store = {
         },
         ReviewImages: [imagesData],
       },
-      optionalOrderedList: [],
     },
     user: {
       [reviewId]: {
@@ -52,7 +51,6 @@ store = {
         },
         ReviewImages: [imagesData],
       },
-      optionalOrderedList: [],
     },
   },
 };
