@@ -31,15 +31,6 @@ store = {
     }
   },
   reviews: {
-    spot: {
-      [reviewId]: {
-        reviewData,
-        User: {
-          userData,
-        },
-        ReviewImages: [imagesData],
-      },
-    },
     user: {
       [reviewId]: {
         reviewData,
@@ -48,6 +39,15 @@ store = {
         },
         Spot: {
           spotData,
+        },
+        ReviewImages: [imagesData],
+      },
+    },
+    spot: {
+      [reviewId]: {
+        reviewData,
+        User: {
+          userData,
         },
         ReviewImages: [imagesData],
       },
